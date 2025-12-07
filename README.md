@@ -1,36 +1,185 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 Modern Todo App with Floating Widget
 
-## Getting Started
+A beautifully animated, glassmorphism-styled Todo app built with Next.js 15 + Tailwind 4.
 
-First, run the development server:
+## 📌 Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+This is a modern, feature-rich Todo List application built with Next.js 15, React 19, and Tailwind CSS 4.
+It includes all essential task management features plus something unique:
+
+## 🪟 A detachable floating widget window
+
+The widget (/widget) shows active tasks in real time, updating automatically as you add or complete tasks in the main dashboard.
+Perfect for keeping your tasks always visible on your desktop while working.
+
+## ✨ Features
+### 🎨 UI / UX
+
+Modern glassmorphism + gradient design
+
+Smooth fade, hover, and staggered animations
+
+Responsive, mobile-friendly layout
+
+Polished empty states and transitions
+
+### ✅ Core Todo Features
+
+Add new tasks with title + description
+
+Mark tasks as complete / active
+
+Delete tasks
+
+Filters: All / Active / Completed
+
+Local storage persistence (no backend required)
+
+### 🪟 Floating Widget Window
+
+/widget shows active tasks in real-time
+
+Automatically opens a compact, moveable desktop window
+
+Works even in a separate tab or window
+
+Ideal “task monitor” while coding or studying
+
+### 📱 Mobile Support
+
+/widget can be added to phone home screen
+
+Works like a minimal task dashboard
+
+## ⚡ Tech Stack
+
+Next.js 15 App Router
+
+React 19
+
+Tailwind CSS 4
+
+LocalStorage Sync
+
+Optional floating window automation
+
+## 📂 Project Structure
+```
+app/
+│
+├── page.js               # Main dashboard
+├── widget/
+│   └── page.js           # Floating widget
+│
+├── layout.js             # Root layout
+├── globals.css           # Tailwind global styles
+│
+postcss.config.mjs   
+
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Installation & Setup
+### 1️⃣ Clone the repository
+```
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+cd YOUR-REPO
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 2️⃣ Install dependencies
+```
+npm install
+```
 
-## Learn More
+### 3️⃣ Start development server
+```
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4️⃣ Open the app
+```
+Main dashboard:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+http://localhost:3000
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+Widget page:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+http://localhost:3000/widget
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+
+## 🪟 Using the Floating Widget
+### 📌 Auto-open
+
+When you open the main dashboard, it attempts to automatically open a floating window:
+
+width: 360px  
+height: 640px  
+movable + resizable  
+no toolbars  
+
+
+Browsers may block the popup on the first attempt → you’ll see a button:
+
+“Open Floating Widget”
+
+Click it once, and from then on, it will auto-open for the entire session.
+
+### 📱 View Widget on Phone (Local Network)
+
+Make sure laptop & phone are on the same WiFi
+
+Get your computer’s IP address (Windows: ipconfig)
+
+Run:
+```
+npx next dev --hostname 0.0.0.0
+
+
+On phone browser:
+
+http://YOUR-IP:3000/widget
+```
+
+## 🌐 Deployment
+
+Deploy easily on platforms like:
+
+Vercel (recommended for Next.js)
+
+Netlify
+
+Cloudflare Pages
+
+Deploy on Vercel
+```
+npm i -g vercel
+
+vercel
+```
+## 🚧 Future Enhancements (Ideas)
+
+ 🔄 Sync tasks across devices (Supabase / MongoDB API)
+
+ 🎚️ Add Light/Dark mode toggle
+
+ 📆 Add due dates + reminders
+
+🔔 Notification badge on widget
+
+ 🔄 Realtime updates using WebSockets
+
+## 🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork the project and submit a pull request.
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## ⭐ Support
+
+If you like this project, please star the repo ⭐
+Your support motivates future updates!
